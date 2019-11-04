@@ -3,7 +3,7 @@ In codebots you create a script to operate a tank in a battle arena and go head-
 Creating a bot is as simple as creating a new class that extends the Bot class:
 
 ```
-class RotateAndRam extends Bot {
+class MyFirstBot extends Bot {
 
   init(id, name) {
     // do something on init
