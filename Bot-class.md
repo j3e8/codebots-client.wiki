@@ -82,11 +82,4 @@ Performs a scan of the entire arena (takes 400ms to complete). Returns a payload
 ```
 
 ### setColor(color)
-Usually called during the `init` phase to optionally set the color of the bot. Valid options for `color` include:
-```
-GREEN() { return 'green'; }
-  static get BLUE() { return 'blue'; }
-  static get GRAY() { return 'gray'; }
-  static get TAN() { return 'tan'; }
-  static get RED() { return 'red'; }
-```
+Usually called during the `init` phase to optionally set the color of the bot. `color` should be a string. Valid options include: `green`, `blue`, `gray`, `tan`, `red`
