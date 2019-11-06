@@ -20,7 +20,7 @@ Returns a Promise. Can be used with optional callback argument instead.
 ### getLocation(callback)
 Returns the current location of the bot
 ```
-{ x: 141.32, y: 119.342 }
+{ x: 41.32, y: 19.342 }
 ```
 Returns a Promise. Can be used with optional callback argument instead.
 
@@ -59,8 +59,8 @@ Performs a scan of the entire arena (takes 400ms to complete). Returns a payload
     {
       "id": "adslkn",
       "location": {
-        x: 121.235,
-        y: 117.231,
+        x: 21.235,
+        y: 17.231,
         rotation: 2.139,
         velocity: 0.015
       }
@@ -77,6 +77,7 @@ Performs a scan of the entire arena (takes 400ms to complete). Returns a payload
   ]
 }
 
+`location` `x` and `y` coordinates are between 0 and 100 (the arena's dimensions)
 `velocity` is between 0 and 0.015
 ```
 
