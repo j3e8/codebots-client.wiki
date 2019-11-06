@@ -14,7 +14,7 @@ Moves the bot forward by the specified distance.
 Returns a Promise. Can be used with optional callback argument instead.
 
 ### getBarrelRotation(callback)
-Returns the barrel's current rotation (in radians).
+Returns the barrel's current rotation (in degrees).
 Returns a Promise. Can be used with optional callback argument instead.
 
 ### getLocation(callback)
@@ -25,7 +25,7 @@ Returns the current location of the bot
 Returns a Promise. Can be used with optional callback argument instead.
 
 ### getRotation(callback)
-Returns the tank's current rotation (in radians).
+Returns the tank's current rotation (in degrees).
 Returns a Promise. Can be used with optional callback argument instead.
 
 ### reload(callback)
@@ -35,20 +35,20 @@ Reloads the tank's cannon so it can fire. The bot must be reloaded between each 
 Moves the bot in reverse by the specified distance.
 Returns a Promise. Can be used with optional callback argument instead.
 
-### rotate(radians, callback)
-Rotates the bot by the given number of radians. Since the barrel is attached to the bot, the absolute barrel angle is inherently affected by this operation while the relative angle between the tank and barrel is not.
+### rotate(degrees, callback)
+Rotates the bot by the given number of degrees. Since the barrel is attached to the bot, the absolute barrel angle is inherently affected by this operation while the relative angle between the tank and barrel is not.
 Returns a Promise. Can be used with optional callback argument instead.
 
-### rotateBarrel(radians, callback)
-Rotates the bot's _barrel_ by the given number of radians (not the body of the tank).
+### rotateBarrel(degrees, callback)
+Rotates the bot's _barrel_ by the given number of degrees (not the body of the tank).
 Returns a Promise. Can be used with optional callback argument instead.
 
-### rotateTo(radians, callback)
-Rotates the bot _to_ the given angle in radians. Since the barrel is attached to the bot, the absolute barrel angle is inherently affected by this operation while the relative angle between the tank and barrel is not.
+### rotateTo(degrees, callback)
+Rotates the bot _to_ the given angle in degrees. Since the barrel is attached to the bot, the absolute barrel angle is inherently affected by this operation while the relative angle between the tank and barrel is not.
 Returns a Promise. Can be used with optional callback argument instead.
 
-### rotateBarrelTo(radians, callback)
-Rotates the bot's barrel to the specified angle in radians (not the body of the tank).
+### rotateBarrelTo(degrees, callback)
+Rotates the bot's barrel to the specified angle in degrees (not the body of the tank).
 Returns a Promise. Can be used with optional callback argument instead.
 
 ### scan(callback)
