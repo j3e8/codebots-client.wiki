@@ -1,4 +1,23 @@
-## Instance Methods
+## Overrideable Instance Methods
+### init(id, name)
+Called when the bot is initialized. This method is useful to get your bot's assigned id.
+
+### start()
+Called one time when the match starts.
+
+### onHit(bullet)
+Called whenever the bot is hit by a bullet. The bullet object provided represents the state of the bullet at the time of impact
+
+### onCrash(bot)
+Called whenever the bot collides with another bot. The bot object provided represents the state of the other bot at the time of impact
+
+### onWallBump()
+Called whenever the bot collides with a wall in the arena
+
+### end()
+Called one time when the match ends.
+
+## Other Instance Methods
 ### broadcast(msg)
 Posts a message to all the other bots in the match
 
