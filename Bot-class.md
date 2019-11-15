@@ -5,8 +5,11 @@ Called when the bot is initialized. This method is useful to get your bot's assi
 ### start()
 Called one time when the match starts.
 
-### onHit(bullet)
-Called whenever the bot is hit by a bullet. The bullet object provided represents the state of the bullet at the time of impact
+### onHit(bot, bullet)
+Called whenever one of this bot's bullets hits another bot. The bot and bullet objects provided represent the respective states of the hit bot and bullet at the time of impact
+
+### onShot(bullet)
+Called whenever the bot is shot by a bullet. The bullet object provided represents the state of the bullet at the time of impact
 
 ### onCrash(bot)
 Called whenever the bot collides with another bot. The bot object provided represents the state of the other bot at the time of impact
