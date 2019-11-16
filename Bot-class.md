@@ -5,11 +5,17 @@ Called when the bot is initialized. This method is useful to get your bot's assi
 ### start()
 Called one time when the match starts.
 
+### onDied(bot, bullet)
+Called when you die. The bot argument represents the state of the bot that killed you at that moment. The bullet (if any) represents the state of the final bullet that did you in.
+
 ### onHit(bot, bullet)
 Called whenever one of this bot's bullets hits another bot. The bot and bullet objects provided represent the respective states of the hit bot and bullet at the time of impact
 
-### onShot(bullet)
-Called whenever the bot is shot by a bullet. The bullet object provided represents the state of the bullet at the time of impact
+### onKill(bot, bullet)
+Called whenever you kill another bot. The bot argument represents the state of the bot you killed at the time of destroying it. The bullet (if any) represents the final state of the bullet that did the deed.
+
+### onShot(bot, bullet)
+Called whenever your bot is shot by a bullet. The bot object provided represents the state of the bot that shot you. The bullet object provided represents the state of the bullet at the time of impact.
 
 ### onCrash(bot)
 Called whenever the bot collides with another bot. The bot object provided represents the state of the other bot at the time of impact
