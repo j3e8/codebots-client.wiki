@@ -118,21 +118,29 @@ Performs a scan of the entire arena (takes 400ms to complete). Returns a payload
   "bots": [
     {
       "id": "adslkn",
+      "name": "Pinkie Pie",
+      "hp": 100,
       "location": {
         x: 21.235,
         y: 17.231,
-        rotation: 2.139,
-        velocity: 0.015
-      }
+      },
+      "rotation": 270,
+      "barrelRotation": 90,
+      "velocity": 0.015,
+      "alive": true
     },
     {
       "id": "syyaso",
+      "name": "Deadly Joe",
+      "hp": 42,
       "location": {
         x: 81.377,
         y: 55.110,
-        rotation: 2.139,
-        velocity: 0.015
-      }
+      },
+      "rotation": 330,
+      "barrelRotation": 19,
+      "velocity": 0,
+      "alive": false
     }
   ]
 }
