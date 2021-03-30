@@ -1,4 +1,4 @@
-## Overrideable Instance Methods
+## Event Methods
 ### init(id, name)
 Called when the bot is initialized. This method is useful to get your bot's assigned id.
 
@@ -55,6 +55,38 @@ Returns a Promise.
 ### getRotation()
 Returns the tank's current rotation (in degrees).
 Returns a Promise.
+
+### getStatus()
+Returns the tank's current status via Promise.
+```
+{
+      id: 1351,
+      name: "M bot",
+      width: 3,
+      height: 3.4054,
+      location: 23.199,
+      rotation: 270,
+      barrel: {
+        height: 1.541,
+        length: 2.2,
+        width: 4.865,
+        rotation: 25,
+        rotationVelocityPerMs: 0.515, // degrees per ms
+        maxRotationVelocityPerMs: 0.515,
+      },
+      color: "gray",
+      hp: 53,
+      alive: true,
+      seized: false,
+      maxHp: 100,
+      velocityPerMs: 0.015,
+      maxVelocityPerMs: 0.015,
+      rotationVelocityPerMs: 0.023,
+      maxRotationVelocityPerMs: 0.023,
+      reloadTimeInMs: 1000,
+      scanDurationInMs: 400,
+    }
+```
 
 ### reload()
 Reloads the tank's cannon so it can fire. The bot must be reloaded between each call to `fire`. It takes 1000ms to reload.
